@@ -1,0 +1,8 @@
+bin/
+obj/
+cikti/
+ayarlar.json*
+simgeler/
+hata.log
+*.user
+.vs/
